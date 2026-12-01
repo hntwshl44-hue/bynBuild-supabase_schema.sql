@@ -1,0 +1,1 @@
+# bynBuild-supabase_schema.sql
